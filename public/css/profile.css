@@ -1,0 +1,339 @@
+.user-profile {
+  background-color: #fffcf4;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.user-profile .kotak {
+  position: absolute;
+  top: 179px;
+  left: 120px;
+  width: 1208px;
+  height: 665px;
+}
+
+.user-profile .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1200px;
+  height: 665px;
+  border-radius: 50px;
+  background: linear-gradient(
+    109deg,
+    rgba(31, 60, 98, 1) 0%,
+    rgba(47, 91, 149, 1) 43%,
+    rgba(63, 122, 200, 1) 100%
+  );
+}
+
+.user-profile .text-wrapper {
+  position: absolute;
+  top: 264px;
+  left: 428px;
+  width: 343px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #fffcf4;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.user-profile .div {
+  position: absolute;
+  top: 333px;
+  left: 429px;
+  width: 343px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #fffcf4;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.user-profile .ID {
+  position: absolute;
+  top: 20px;
+  left: 31px;
+  width: 409px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #fffcf4;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.user-profile .span {
+  font-weight: 600;
+}
+
+.user-profile .text-wrapper-2 {
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.user-profile .tanggal-lahir {
+  position: absolute;
+  top: 20px;
+  left: 31px;
+  width: 409px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #fffcf4;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.user-profile .rectangle-2 {
+  position: absolute;
+  top: 968px;
+  left: 0;
+  width: 1440px;
+  height: 56px;
+  background-color: #1e3a5f;
+}
+
+.user-profile .p {
+  position: absolute;
+  top: 978px;
+  left: 508px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #fffcf4;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.user-profile .ellipse {
+  top: 243px;
+  left: 620px;
+  width: 200px;
+  height: 200px;
+  border-radius: 100px;
+  position: absolute;
+  background-color: #d9d9d9;
+}
+
+.user-profile .rectangle-3 {
+  position: absolute;
+  top: 393px;
+  left: 31px;
+  width: 472px;
+  height: 101px;
+  background-color: #ffffff33;
+  border-radius: 20px;
+}
+
+.user-profile .group {
+  position: absolute;
+  width: 472px;
+  height: 101px;
+  top: 552px;
+  left: 31px;
+  display: flex;
+}
+
+.user-profile .group-2 {
+  width: 474px;
+  height: 101px;
+  position: relative;
+}
+
+.user-profile .no-tlf {
+  position: absolute;
+  top: 20px;
+  left: 31px;
+  width: 409px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 400;
+  color: #fffcf4;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.user-profile .rectangle-4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 472px;
+  height: 101px;
+  background-color: #ffffff33;
+  border-radius: 20px;
+}
+
+.user-profile .rectangle-5 {
+  position: absolute;
+  top: 393px;
+  left: 697px;
+  width: 472px;
+  height: 101px;
+  background-color: #ffffff33;
+  border-radius: 20px;
+}
+
+.user-profile .navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1448px;
+  height: 112px;
+}
+
+.user-profile .rectangle-6 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 112px;
+  background: linear-gradient(
+    90deg,
+    rgba(30, 58, 95, 1) 0%,
+    rgba(74, 144, 226, 1) 100%
+  );
+}
+
+.user-profile .text-wrapper-3 {
+  position: absolute;
+  top: 38px;
+  left: 848px;
+  width: 104px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #fffcf4;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.user-profile .text-wrapper-3:hover,
+.user-profile .text-wrapper-4:hover,
+.user-profile .text-wrapper-5:hover,
+.user-profile .text-wrapper-6:hover {
+  opacity: 0.8;
+}
+
+.user-profile .text-wrapper-4 {
+  position: absolute;
+  top: 38px;
+  left: 989px;
+  width: 101px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #fffcf4;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.user-profile .text-wrapper-5 {
+  position: absolute;
+  top: 38px;
+  left: 1127px;
+  width: 85px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #fffcf4;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.user-profile .text-wrapper-6 {
+  position: absolute;
+  top: 38px;
+  left: 1249px;
+  width: 71px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 500;
+  color: #fffcf4;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.user-profile .text-wrapper-7 {
+  position: absolute;
+  top: 273px;
+  left: 671px;
+  width: 99px;
+  font-family: "Poppins", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 96px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.user-profile .ellipse-2 {
+  top: 393px;
+  left: 756px;
+  width: 52px;
+  height: 50px;
+  border-radius: 26px / 25px;
+  border: 1px solid;
+  border-color: #000000;
+  position: absolute;
+  background-color: #d9d9d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.user-profile .ellipse-2:hover {
+  background-color: #c4c4c4;
+}
+
+.user-profile .ph-pencil-light {
+  width: 26px;
+  height: 26px;
+  aspect-ratio: 1;
+}
+
+.user-profile .group-3 {
+  position: absolute;
+  top: 27px;
+  left: 117px;
+  width: 186px;
+  height: 58px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.user-profile .homework {
+  width: 58px;
+  height: 58px;
+  aspect-ratio: 1;
+}
+
+.user-profile .LIBRAE {
+  width: 120px;
+  height: 28px;
+  aspect-ratio: 4.31;
+}

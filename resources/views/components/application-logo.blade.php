@@ -1,0 +1,1 @@
+<img src="{{ asset('img/LOGO.svg') }}" alt="LIBRAE Logo" {{ $attributes }}>
